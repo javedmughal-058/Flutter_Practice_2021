@@ -1,3 +1,5 @@
 
 *.dart
 *.dart
+config.bat
+node_modules
